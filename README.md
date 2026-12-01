@@ -212,3 +212,7 @@ ruff check perfectref tests
 inclusion, an inverse property, a symmetric property, a general class axiom and
 an equivalent class; `examples/ontologies/pizza.owl` is the Manchester Pizza
 ontology.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
